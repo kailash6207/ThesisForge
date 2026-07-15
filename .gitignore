@@ -1,0 +1,11 @@
+# Environments
+.env
+__pycache__/
+venv/
+env/
+
+# Databases & Data
+chroma_db/
+data/
+chat_history.json
+chat_sessions_archive.json
