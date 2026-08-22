@@ -171,3 +171,36 @@ Plaintext
 |                      |                                                |
 | [User Profile]       | [ (Clip) Ask a question... (auto-resizing) ^ ] |
 +----------------------+------------------------------------------------+
+💻 Implementation Notes
+Transitioning the UI
+To fully realize the Tailwind UI design, consider decoupling the architecture:
+
+Backend: Convert app.py into a FastAPI application. Wrap the fetch_and_download_papers and LangChain query chain into API routes (e.g., POST /api/chat).
+
+Frontend: Serve the index.html static file. Use Vanilla JavaScript or React to handle state, using fetch() to post messages to the FastAPI backend and dynamically render the chat bubbles without full-page reloads.
+
+📄 License
+This project is licensed under the MIT License - see below for details.
+
+Plaintext
+MIT License
+
+Copyright (c) 2026
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
