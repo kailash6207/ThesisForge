@@ -12,6 +12,7 @@ An intelligent Retrieval-Augmented Generation (RAG) system designed to automate 
    - [Wireframes (Before & After)](#interface-wireframes)
 3. [Installation & Setup](#-installation--setup)
 4. [Implementation Notes](#-implementation-notes)
+5. [License](#-license)
 
 ---
 
